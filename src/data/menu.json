@@ -1,0 +1,104 @@
+{
+  "icecekler": {
+    "sicakIcecekler": [
+      { "name": "Kahve", "price": 20 },
+      { "name": "Çay", "price": 10 },
+      { "name": "Sıcak Çikolata", "price": 25 }
+    ],
+    "sogukIcecekler": [
+      { "name": "Kola", "price": 18 },
+      { "name": "Ayran", "price": 12 },
+      { "name": "Limonata", "price": 20 }
+    ],
+    "alkolluIcecekler": [
+      { "name": "Bira (şişe)", "price": 35 },
+      { "name": "Şarap (bardak)", "price": 45 }
+    ]
+  },
+  "aperatifler": [
+    { "name": "Çıtır Patates", "price": 15 },
+    { "name": "Zeytin Tabağı", "price": 20 }
+  ],
+  "corbalar": [
+    { "name": "Mercimek Çorbası", "price": 25 },
+    { "name": "Tarhana Çorbası", "price": 25 }
+  ],
+  "salatalar": [
+    { "name": "Çoban Salata", "price": 35 },
+    { "name": "Sezar Salata", "price": 45 }
+  ],
+  "anaYemekler": {
+    "etYemekleri": [
+      { "name": "İskender", "price": 120 },
+      { "name": "Adana Kebap", "price": 110 }
+    ],
+    "tavukYemekleri": [
+      { "name": "Tavuk Izgara", "price": 85 },
+      { "name": "Tavuk Şiş", "price": 90 }
+    ],
+    "vejeteryan": [
+      { "name": "Mantar Risotto", "price": 70 },
+      { "name": "Sebzeli Güveç", "price": 65 }
+    ],
+    "denizUrunleri": [
+      { "name": "Levrek Izgara", "price": 150 },
+      { "name": "Karides Sote", "price": 140 }
+    ]
+  },
+  "pizzalar": {
+    "klasik": [
+      { "name": "Margherita", "price": 95, "ingredients": ["Domates Sosu", "Mozerella"] },
+      { "name": "Pepperoni", "price": 110, "ingredients": ["Pepperoni", "Domates Sosu", "Mozerella"] }
+    ],
+    "ozel": [
+      { "name": "Truffle Mushroom", "price": 150, "ingredients": ["Karahindiba", "Truffle Yağı", "Parmesan"] },
+      { "name": "Ankara Special", "price": 130, "ingredients": ["Sucuk", "Kaşar", "Biber", "Soğan"] }
+    ],
+    "boyutFarklari": {
+      "kucuk": 0,
+      "orta": 15,
+      "buyuk": 30
+    },
+    "ekstralar": [
+      { "name": "Ekstra Peynir", "price": 10 },
+      { "name": "Mantar", "price": 8 },
+      { "name": "Salam", "price": 12 }
+    ]
+  },
+  "burgerler": {
+    "etli": [
+      { "name": "Classic Beef", "price": 80, "ingredients": ["Dana", "Marul", "Turşu", "Special Sos"] },
+      { "name": "Double Cheese", "price": 95, "ingredients": ["Çift Et", "Çift Peynir", "Marul"] }
+    ],
+    "vejetaryan": [
+      { "name": "Vegan Burger", "price": 70, "ingredients": ["Barbunya Köftesi", "Marul", "Soğan"] }
+    ],
+    "ekstralar": [
+      { "name": "Ekstra Peynir", "price": 10 },
+      { "name": "Jalapeno", "price": 5 },
+      { "name": "Soğan Halkası", "price": 12 }
+    ]
+  },
+  "tatlilar": {
+    "pastalar": [
+      { "name": "Çikolatalı Pasta", "price": 45 },
+      { "name": "Red Velvet", "price": 50 }
+    ],
+    "dondurmalar": [
+      { "name": "Vanilya", "price": 25 },
+      { "name": "Çilekli", "price": 27 }
+    ],
+    "geleneksel": [
+      { "name": "Sütlaç", "price": 30 },
+      { "name": "Kazandibi", "price": 35 }
+    ]
+  },
+  "ekstralar": [
+    { "name": "Acılı Ezme", "price": 20 },
+    { "name": "Ekstra Ekmek", "price": 5 }
+  ],
+  "cocukMenu": [
+    { "name": "Çocuk Menüsü (Tavuk + Patates + Meyve Suyu)", "price": 50 },
+    { "name": "Mini Burger", "price": 45 }
+  ]
+}

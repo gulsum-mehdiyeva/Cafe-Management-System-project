@@ -1,0 +1,18 @@
+[
+  { "masaNo": 1, "durum": "bos", "kapasite": 2, "konum": "ic" },
+  { "masaNo": 2, "durum": "bos", "kapasite": 4, "konum": "ic" },
+  { "masaNo": 3, "durum": "bos", "kapasite": 6, "konum": "dis" },
+  { "masaNo": 4, "durum": "bos", "kapasite": 4, "konum": "ic" },
+  { "masaNo": 5, "durum": "bos", "kapasite": 8, "konum": "teras" },
+    { "masaNo": 6, "durum": "bos", "kapasite": 2, "konum": "ic" },
+  { "masaNo": 7, "durum": "bos", "kapasite": 4, "konum": "ic" },
+  { "masaNo": 8, "durum": "bos", "kapasite": 6, "konum": "dis" },
+  { "masaNo": 9, "durum": "bos", "kapasite": 4, "konum": "ic" },
+  { "masaNo": 10, "durum": "bos", "kapasite": 8, "konum": "teras" },
+    { "masaNo": 11, "durum": "bos", "kapasite": 2, "konum": "ic" },
+  { "masaNo": 12, "durum": "bos", "kapasite": 4, "konum": "ic" },
+  { "masaNo": 13, "durum": "bos", "kapasite": 6, "konum": "dis" },
+  { "masaNo": 14, "durum": "bos", "kapasite": 4, "konum": "ic" },
+  { "masaNo": 15, "durum": "bos", "kapasite": 8, "konum": "teras" }
+  
+]
